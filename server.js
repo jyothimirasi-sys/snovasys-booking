@@ -460,7 +460,7 @@ async function startServer() {
             console.log(`Server running on port ${PORT}`);
         });
     } catch (err) {
-        console.error('Server startup failed:', err.message);
+        console.error('Server startup failed:', err);
         process.exit(1);
     }
 }
